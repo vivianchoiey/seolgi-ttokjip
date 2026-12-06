@@ -319,6 +319,9 @@ const card = (src, name, dot, extra = "") => `<article class="card${extra}" data
   `<div class="more">${btns}</div></article>`;
 document.getElementById("grid").innerHTML =
   FLAVORS.map((f, i) => card(`img/flavor-${i}.webp`, f.name, f.dark ? f.bg : f.acc)).join("") +
+  card("img/panel.webp", "🍡 버튼 · 맛 고정 · 글자 크기 · 무늬", "", " loadcard") +
+  card("img/edit.webp", "메시지 수정 칸도 또렷하게", "", " loadcard") +
+  card("img/delete.webp", "대화 삭제 버튼도 맛 색으로", "", " loadcard") +
   card(LOADING_IMG, "답변 기다릴 땐 설기 콩콩", "", " loadcard");
 document.getElementById("chips").innerHTML = FLAVORS.map(f => `<span class="chip"><i style="background:${f.dark ? f.bg : f.acc}"></i>${f.name}</span>`).join("");
 
